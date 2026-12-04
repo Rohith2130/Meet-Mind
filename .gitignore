@@ -1,0 +1,81 @@
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+
+# ==========================================
+# Node.js (Backend & Frontend)
+# ==========================================
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp
+.pnp.*
+.eslintcache
+
+# ==========================================
+# Frontend Build & Test Artifacts (Vite/Vitest)
+# ==========================================
+dist/
+dist-ssr/
+build/
+.vite/
+coverage/
+*.local
+
+# ==========================================
+# Python (AI Service)
+# ==========================================
+.venv/
+**/.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Databases, Vector Storage & Generated Data
+# ==========================================
+qdrant_storage/
+**/qdrant_storage/
+*.db
+*.sqlite
+*.sqlite3
+data/generated-context/*
+!data/generated-context/.gitkeep
+
+# ==========================================
+# Logs, Temporary Files & OS/IDE
+# ==========================================
+logs/
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+

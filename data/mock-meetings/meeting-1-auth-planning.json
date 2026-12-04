@@ -1,0 +1,26 @@
+{
+  "meetingId": "meeting-001",
+  "projectId": "project-meetmind-alpha",
+  "title": "Authentication delivery planning",
+  "date": "2026-09-01T09:00:00Z",
+  "participants": [
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Backend Engineer" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" },
+    { "userId": "user-omar", "name": "Omar Khan", "role": "QA Engineer" }
+  ],
+  "attendees": [
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" },
+    { "userId": "user-omar", "name": "Omar Khan" }
+  ],
+  "speakerNames": ["Rahul Mehta", "Priya Nair", "Elena Rodriguez", "Omar Khan"],
+  "transcript": [
+    { "timestamp": "00:00:08", "speaker": "Elena Rodriguez", "text": "Our target release is Friday, September 18. Today we need to confirm the authentication path." },
+    { "timestamp": "00:00:25", "speaker": "Rahul Mehta", "text": "I will own the authentication API, token refresh flow, and session middleware. I can have it ready by Tuesday, September 8." },
+    { "timestamp": "00:00:49", "speaker": "Priya Nair", "text": "I will build the login and account screens, but my frontend integration is blocked until Rahul exposes the authentication endpoints." },
+    { "timestamp": "00:01:12", "speaker": "Omar Khan", "text": "QA can start the authentication test plan once the endpoint contract is available." },
+    { "timestamp": "00:01:27", "speaker": "Elena Rodriguez", "text": "Confirmed: Rahul owns authentication due September 8, Priya's integration depends on it, and the release remains September 18." }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meetingId": "meeting-004",
+  "projectId": "project-meetmind-alpha",
+  "title": "LLM Agent Gateway and Prompt Routing Architecture",
+  "date": "2026-09-18T10:00:00Z",
+  "participants": [
+    { "userId": "user-vikram", "name": "Vikram Singh", "role": "Principal AI Architect" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Tech Lead" },
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Lead Infrastructure Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" }
+  ],
+  "attendees": [
+    { "userId": "user-vikram", "name": "Vikram Singh" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" }
+  ],
+  "speakerNames": ["Vikram Singh", "Priya Nair", "Rahul Mehta", "Elena Rodriguez"],
+  "transcript": [
+    { "timestamp": "00:00:08", "speaker": "Elena Rodriguez", "text": "Our Q4 milestone requires an enterprise LLM Agent Gateway with multi-model fallback and real-time token streaming. Let's lock in ownership and delivery milestones." },
+    { "timestamp": "00:00:32", "speaker": "Vikram Singh", "text": "I designed the semantic cache and routing policy. We decided to standardize on Server-Sent Events for token streaming instead of WebSocket polling." },
+    { "timestamp": "00:00:58", "speaker": "Rahul Mehta", "text": "I will own the multi-provider fallback engine and token bucket rate limiter. I will deliver the gateway proxy service by Wednesday, September 23." },
+    { "timestamp": "00:01:25", "speaker": "Priya Nair", "text": "I will build the agent reasoning trace UI and token usage graphs. My frontend integration is blocked until Rahul exposes the gateway streaming endpoint." },
+    { "timestamp": "00:01:50", "speaker": "Elena Rodriguez", "text": "Confirmed: Rahul delivers the gateway router by September 23, Priya's UI depends on it, and staging deployment is scheduled for September 25." }
+  ]
+}
+

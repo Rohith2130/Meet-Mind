@@ -1,0 +1,25 @@
+{
+  "meetingId": "meeting-003",
+  "projectId": "project-meetmind-alpha",
+  "title": "Authentication completion and integration kickoff",
+  "date": "2026-09-14T09:00:00Z",
+  "participants": [
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Backend Engineer" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" },
+    { "userId": "user-omar", "name": "Omar Khan", "role": "QA Engineer" }
+  ],
+  "attendees": [
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" },
+    { "userId": "user-omar", "name": "Omar Khan" }
+  ],
+  "speakerNames": ["Rahul Mehta", "Priya Nair", "Elena Rodriguez", "Omar Khan"],
+  "transcript": [
+    { "timestamp": "00:00:07", "speaker": "Rahul Mehta", "text": "Authentication is complete. The API contract, token refresh flow, and session middleware are deployed to the integration environment." },
+    { "timestamp": "00:00:30", "speaker": "Priya Nair", "text": "Great, I can begin frontend authentication integration today. I expect the login and account screens to be ready for QA by September 17." },
+    { "timestamp": "00:00:51", "speaker": "Omar Khan", "text": "QA will start integration checks as soon as Priya's build is available." },
+    { "timestamp": "00:01:07", "speaker": "Elena Rodriguez", "text": "The authentication blocker is resolved. The revised September 23 release remains achievable, subject to frontend integration and regression testing." }
+  ]
+}

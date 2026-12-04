@@ -1,0 +1,28 @@
+{
+  "meetingId": "meeting-006",
+  "projectId": "project-meetmind-alpha",
+  "title": "Zero-Trust Security, OAuth2 Token Rotation and Release Sign-Off",
+  "date": "2026-10-02T10:00:00Z",
+  "participants": [
+    { "userId": "user-vikram", "name": "Vikram Singh", "role": "Principal AI Architect" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Tech Lead" },
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Lead Infrastructure Engineer" },
+    { "userId": "user-omar", "name": "Omar Khan", "role": "Lead QA Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" }
+  ],
+  "attendees": [
+    { "userId": "user-vikram", "name": "Vikram Singh" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-omar", "name": "Omar Khan" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" }
+  ],
+  "speakerNames": ["Rahul Mehta", "Priya Nair", "Omar Khan", "Elena Rodriguez"],
+  "transcript": [
+    { "timestamp": "00:00:08", "speaker": "Rahul Mehta", "text": "The WebSocket backpressure worker and OAuth2 token rotation middleware are both deployed. Connection pooling and token refresh are validated across all cluster nodes." },
+    { "timestamp": "00:00:34", "speaker": "Priya Nair", "text": "Frontend streaming integration is complete. The real-time agent thought trace component renders smoothly with zero socket dropped frames." },
+    { "timestamp": "00:00:58", "speaker": "Omar Khan", "text": "QA stress testing with 10,000 concurrent socket connections passed successfully. All OWASP security checks passed with zero findings." },
+    { "timestamp": "00:01:20", "speaker": "Elena Rodriguez", "text": "The streaming blocker is resolved and security sign-off is officially approved. The team is greenlit for the October 6 production launch." }
+  ]
+}
+

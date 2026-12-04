@@ -1,0 +1,26 @@
+{
+  "meetingId": "meeting-002",
+  "projectId": "project-meetmind-alpha",
+  "title": "Authentication status and release risk review",
+  "date": "2026-09-09T09:00:00Z",
+  "participants": [
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Backend Engineer" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" },
+    { "userId": "user-omar", "name": "Omar Khan", "role": "QA Engineer" }
+  ],
+  "attendees": [
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" },
+    { "userId": "user-omar", "name": "Omar Khan" }
+  ],
+  "speakerNames": ["Rahul Mehta", "Priya Nair", "Elena Rodriguez", "Omar Khan"],
+  "transcript": [
+    { "timestamp": "00:00:06", "speaker": "Elena Rodriguez", "text": "Let's review authentication and the September 18 release target." },
+    { "timestamp": "00:00:19", "speaker": "Rahul Mehta", "text": "Authentication is still incomplete. Token refresh is working, but the session middleware needs another two days. My revised deadline is Friday, September 11." },
+    { "timestamp": "00:00:43", "speaker": "Priya Nair", "text": "My frontend integration remains blocked by the missing authentication endpoints. I can begin as soon as Rahul finishes." },
+    { "timestamp": "00:01:02", "speaker": "Omar Khan", "text": "The delay leaves less time for regression testing, so this is a release risk." },
+    { "timestamp": "00:01:18", "speaker": "Elena Rodriguez", "text": "We are delaying the release to Wednesday, September 23. The authentication dependency remains the critical path." }
+  ]
+}

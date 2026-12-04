@@ -1,0 +1,9 @@
+# API and schema validation
+fastapi
+pydantic
+python-dotenv
+qdrant-client
+uvicorn
+
+# Agent orchestration and the Google Gemini provider
+strands-agents[gemini]

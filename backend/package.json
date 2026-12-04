@@ -1,0 +1,21 @@
+{
+  "name": "meetmind-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API backend for Meeting Intelligence and Project Execution Agent.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch-path=src src/server.js",
+    "test": "node --test",
+    "lint": "node --check src/app.js && node --check src/server.js && node --check src/config/env.js && node --check src/config/database.js && node --check src/controllers/healthController.js && node --check src/controllers/projectController.js && node --check src/controllers/taskController.js && node --check src/controllers/meetingController.js && node --check src/middleware/errorHandler.js && node --check src/middleware/requestLogger.js && node --check src/routes/healthRoutes.js && node --check src/routes/projectRoutes.js && node --check src/routes/taskRoutes.js && node --check src/routes/meetingRoutes.js && node --check src/services/healthService.js && node --check src/services/meetingContextService.js && node --check src/services/projectStateService.js && node --check src/services/taskService.js && node --check src/services/dependencyIntelligenceService.js && node --check src/services/meetingProcessingService.js && node --check src/services/meetingRoomService.js && node --check src/models/user.js && node --check src/models/project.js && node --check src/models/meeting.js && node --check src/models/attendance.js && node --check src/models/task.js && node --check src/models/decision.js && node --check src/models/dependency.js && node --check src/models/projectState.js && node --check tests/health.test.js && node --check tests/models.test.js && node --check tests/meetingContextService.test.js && node --check tests/projectStateService.test.js && node --check tests/taskMapping.test.js && node --check tests/dependencyIntelligence.test.js && node --check tests/meetingProcess.test.js && node --check tests/meetingRoom.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.24.12"
+  }
+}

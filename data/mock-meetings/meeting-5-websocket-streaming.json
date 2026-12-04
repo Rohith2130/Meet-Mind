@@ -1,0 +1,29 @@
+{
+  "meetingId": "meeting-005",
+  "projectId": "project-meetmind-alpha",
+  "title": "Real-time WebSocket Streaming and Latency Risk Triage",
+  "date": "2026-09-21T10:00:00Z",
+  "participants": [
+    { "userId": "user-vikram", "name": "Vikram Singh", "role": "Principal AI Architect" },
+    { "userId": "user-priya", "name": "Priya Nair", "role": "Frontend Tech Lead" },
+    { "userId": "user-rahul", "name": "Rahul Mehta", "role": "Lead Infrastructure Engineer" },
+    { "userId": "user-omar", "name": "Omar Khan", "role": "Lead QA Engineer" },
+    { "userId": "user-elena", "name": "Elena Rodriguez", "role": "Engineering Manager" }
+  ],
+  "attendees": [
+    { "userId": "user-vikram", "name": "Vikram Singh" },
+    { "userId": "user-priya", "name": "Priya Nair" },
+    { "userId": "user-rahul", "name": "Rahul Mehta" },
+    { "userId": "user-omar", "name": "Omar Khan" },
+    { "userId": "user-elena", "name": "Elena Rodriguez" }
+  ],
+  "speakerNames": ["Elena Rodriguez", "Rahul Mehta", "Priya Nair", "Omar Khan"],
+  "transcript": [
+    { "timestamp": "00:00:06", "speaker": "Elena Rodriguez", "text": "Let's review the real-time agent token streaming performance and our September 25 staging deadline." },
+    { "timestamp": "00:00:22", "speaker": "Rahul Mehta", "text": "During high-concurrency benchmarks, the WebSocket multiplexer encountered backpressure buffer overflows above 2,000 active streams. I must re-architect the socket buffer with Redis PubSub. My revised deadline for the streaming gateway is Tuesday, September 29." },
+    { "timestamp": "00:00:48", "speaker": "Priya Nair", "text": "Because of the socket buffer overflow, frontend live stream rendering remains blocked. I cannot finish the streaming canvas component until Rahul stabilizes the WebSocket server." },
+    { "timestamp": "00:01:14", "speaker": "Omar Khan", "text": "This delay compresses our soak testing window. Releasing without multi-tenant buffer tests poses a critical stability risk." },
+    { "timestamp": "00:01:36", "speaker": "Elena Rodriguez", "text": "Acknowledged. This is an official release risk. We are delaying the staging milestone to Friday, October 2 to ensure socket reliability." }
+  ]
+}
+
